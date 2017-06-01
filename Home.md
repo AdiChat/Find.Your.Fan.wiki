@@ -19,7 +19,7 @@ Here is the map of my followers:
  > python main.py adichat repository-hunter 3 # For stars of a repository
 ```
 
-Open index.html in a browser and enjoy! 🎉 
+Open map.html in a browser and enjoy! 🎉 
 
 ## Want to add/ look at the map of an organization/ human?
 
