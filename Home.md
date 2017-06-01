@@ -8,7 +8,7 @@ Here is the map of my followers:
 ```python
  > git clone https://github.com/AdiChat/Find.Your.Fan.git
 
- > cd Find.Your.Fan
+ > cd Find.Your.Fan\code
 
  > python main.py adichat # For a human
 
