@@ -10,6 +10,10 @@
  > python main.py adichat # For a human
 
  > python main.py google 1 # For an organization
+
+ > python main.py adichat repository-hunter 2 # For forks of a repository
+
+ > python main.py adichat repository-hunter 3 # For stars of a repository
 ```
 
 Open index.html in a browser and enjoy! 🎉 
