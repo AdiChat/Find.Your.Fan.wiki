@@ -2,14 +2,15 @@
 
 
 ## Usage
+```python
+ > git clone https://github.com/AdiChat/Find.Your.Fan.git
 
- `git clone https://github.com/AdiChat/Find.Your.Fan.git`
+ > cd Find.Your.Fan
 
- `cd Find.Your.Fan`
+ > python main.py adichat # For a human
 
- `python main.py adichat # For a human`
-
- `python main.py google 1 # For an organization`
+ > python main.py google 1 # For an organization
+```
 
 Open index.html in a browser and enjoy! 🎉 
 
