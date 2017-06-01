@@ -5,6 +5,9 @@ Here is the map of my followers:
 ![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/%40adichat/followers_of_adichat.png "Fans of @adichat")
 
 ## Usage
+
+Add your `access token` for GitHub API in `main.py` and drive into the terminal 💻:
+
 ```python
  > git clone https://github.com/AdiChat/Find.Your.Fan.git
 
