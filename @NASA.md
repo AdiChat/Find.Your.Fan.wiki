@@ -8,3 +8,5 @@ It is quite ironic. NASA claimed, in 2015, that GitHub can help us settle in spa
 
 ![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/%40nasa/nasa.png "Members of @nasa")
 
+A controversial doubt on the article: _Why NASA Thinks GitHub Can Help Us Settle in Space?_ ([here](https://www.inverse.com/article/6692-why-nasa-loves-github))
+
