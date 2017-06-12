@@ -4,7 +4,7 @@ Why do all **NASA** developers reside in the United States of America :american_
 
 It is quite ironic. NASA claimed, in 2015, that GitHub can help us settle in space and moved some of this development to the open source wilderness. On the other hand, all members of the NASA organization reside in the USA.
 
-# Map of [NASA](https://github.com/nasa):
+# Member map of [NASA](https://github.com/nasa):
 
 ![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/%40nasa/nasa.png "Members of @nasa")
 
