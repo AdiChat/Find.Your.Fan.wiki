@@ -8,5 +8,13 @@ It is quite ironic. NASA claimed, in 2015, that GitHub can help us settle in spa
 
 ![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/%40nasa/nasa.png "Members of @nasa")
 
+As **NASA** allows anyone to view the real-time cameras, which point out towards space by going online, many alien chasers devote hours to watching them looking or evidence of alien space craft.
+
+Following is the leaked image of the **UFO sighting**:
+
+![alt text](http://cdn.images.express.co.uk/img/dynamic/80/590x/secondary/ISS-UFO2-518835.jpg "NASA UFO leaked image")
+
+Therefore, it is reasonable to assume the more restricted the diversity of NASA employees, less is the chance of data leak.
+
 A controversial doubt on the article: _Why NASA Thinks GitHub Can Help Us Settle in Space?_ ([here](https://www.inverse.com/article/6692-why-nasa-loves-github))
 
