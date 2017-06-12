@@ -8,7 +8,7 @@ It is quite ironic. NASA claimed, in 2015, that GitHub can help us settle in spa
 
 ![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/%40nasa/nasa.png "Members of @nasa")
 
-As **NASA** allows anyone to view the real-time cameras, which point out towards space by going online, many alien chasers devote hours to watching them looking or evidence of alien space craft.
+As **NASA** allows anyone to view the real-time cameras, which point out towards space by going online, many alien chasers devote hours to watching them looking or evidence of alien spacecraft.
 
 Following is the leaked image of the **UFO sighting**:
 
@@ -18,3 +18,6 @@ Therefore, it is reasonable to assume the more restricted the diversity of NASA 
 
 A controversial doubt on the article: _Why NASA Thinks GitHub Can Help Us Settle in Space?_ ([here](https://www.inverse.com/article/6692-why-nasa-loves-github))
 
+Using this repository, you can analyze the distribution of your followers, members of an organization and many more and arrive at amazing results or provide proof for known facts as above.
+
+Enjoy! 🎉 
