@@ -3,7 +3,7 @@
 > At the end of the day it's the fans who make you who you are.
 
 This work provides two key features:
-* Create a joint image of all members at an organization
+* Create a collage of all members at an organization
 * Create a World map of location of:
    * your followers
    * members of an organization
