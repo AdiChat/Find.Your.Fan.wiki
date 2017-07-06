@@ -8,7 +8,8 @@ This work provides two key features:
    * People who have forked a repository
    * People who have starred a repository
 
-![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/images/duckduckgo.jpg "Fans of @adichat")
+Following is the joint image of all members at [DuckDuckGo](https://github.com/duckduckgo):
+![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/images/duckduckgo.jpg "@DuckDuckGo")
 
 
 Here is the map of my followers:
