@@ -1,5 +1,13 @@
 # Where does your fans live?
 
+This work provides two key features:
+* Create a joint image of all members at an organization
+* Create a World map of location of:
+   * your followers
+   * members of an organization
+   * People who have forked a repository
+   * People who have starred a repository
+
 Here is the map of my followers:
 
 ![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/%40adichat/followers_of_adichat.png "Fans of @adichat")
