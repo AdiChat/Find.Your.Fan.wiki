@@ -8,6 +8,9 @@ This work provides two key features:
    * People who have forked a repository
    * People who have starred a repository
 
+![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/images/duckduckgo.jpg "Fans of @adichat")
+
+
 Here is the map of my followers:
 
 ![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/%40adichat/followers_of_adichat.png "Fans of @adichat")
