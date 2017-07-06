@@ -41,6 +41,8 @@ Add your `access token` for GitHub API in `main.py` and drive into the terminal 
 
 Open map.html in a browser and enjoy! 🎉 
 
+See the group image of [Google](https://github.com/google) [here](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/images/duckduckgo.jpg)
+
 ## Want to add/ look at the map of an organization/ human?
 
    Tell us by opening an issue [here](https://github.com/AdiChat/Find.Your.Fan/issues/new) and we will add it right away. 👍
