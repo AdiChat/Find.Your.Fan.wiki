@@ -1,4 +1,6 @@
-# Where does your fans live?
+# Where do your fans live and did you take a group image :camera_flash: ?
+
+> At the end of the day it's the fans who make you who you are.
 
 This work provides two key features:
 * Create a joint image of all members at an organization
@@ -9,6 +11,7 @@ This work provides two key features:
    * People who have starred a repository
 
 Following is the joint image of all members at [DuckDuckGo](https://github.com/duckduckgo):
+
 ![alt text](https://github.com/AdiChat/Find.Your.Fan/blob/master/data/images/duckduckgo.jpg "@DuckDuckGo")
 
 
@@ -32,6 +35,8 @@ Add your `access token` for GitHub API in `main.py` and drive into the terminal 
  > python main.py adichat repository-hunter 2 # For forks of a repository
 
  > python main.py adichat repository-hunter 3 # For stars of a repository
+
+ > python team.py duckduckgo # To create team image of members of DuckDuckGo
 ```
 
 Open map.html in a browser and enjoy! 🎉 
