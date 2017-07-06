@@ -1,4 +1,4 @@
-# Where do your fans live and did you take a group image :camera_flash: ?
+### Where do your fans live? Did you take a group image :camera_flash: ?
 
 > At the end of the day it's the fans who make you who you are.
 
